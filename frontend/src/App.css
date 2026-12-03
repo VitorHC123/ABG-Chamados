@@ -1,0 +1,1025 @@
+
+/* ==========================================
+   ABG CHAMADOS — IDENTIDADE VISUAL
+   ========================================== */
+
+:root {
+  --navy: #17243a;
+  --navy-light: #263b59;
+  --navy-hover: #304968;
+  --gold: #c7a65b;
+  --background: #f4f6f9;
+  --surface: #ffffff;
+  --text: #263449;
+  --muted: #7b8797;
+  --border: #e5eaf0;
+  --blue: #315f9e;
+  --green: #287849;
+  --red: #a43c3c;
+  --orange: #986d1d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+
+/* ==========================================
+   LAYOUT — OCUPAR TODA A TELA
+   ========================================== */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+}
+
+.app {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 30px;
+  flex: 1;
+}
+
+/* Barra superior em toda a largura disponível */
+.topbar {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+/* Área de chamados aproveita o espaço disponível */
+.tickets-section {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Tabela acompanha a largura da área */
+.table-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.tickets-table {
+  width: 100%;
+  min-width: 1250px;
+}
+
+/* ==========================================
+   ADAPTAÇÃO PARA MONITORES
+   ========================================== */
+
+@media (min-width: 1600px) {
+  .content {
+    padding: 35px 40px;
+  }
+
+  .tickets-section {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .content {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 190px;
+    min-width: 190px;
+  }
+
+  .content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+
+  .content {
+    padding: 15px;
+  }
+
+  .topbar {
+    padding: 0 15px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .tickets-section {
+    padding: 15px;
+  }
+}
+
+
+/* ==========================================
+   MENU LATERAL
+   ========================================== */
+
+.sidebar {
+  width: 245px;
+  min-width: 245px;
+  background: var(--navy);
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 38px;
+}
+
+.brand-mark {
+  border: 1px solid var(--gold);
+  color: #d8bb78;
+  padding: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.brand strong,
+.brand span {
+  display: block;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.brand span {
+  color: var(--gold);
+  margin-top: 4px;
+}
+
+.menu-label {
+  font-size: 15px;
+  color: #8995a8;
+  letter-spacing: 1.5px;
+  padding: 0 10px 14px;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 7px;
+}
+
+.menu-item {
+  color: #c6cfdb;
+  text-decoration: none;
+  padding: 13px 12px;
+  border-radius: 7px;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.menu-item:hover {
+  background: #223650;
+  color: white;
+}
+
+.menu-item span {
+  display: inline-block;
+  width: 25px;
+}
+
+.menu-item.active {
+  background: #293c58;
+  color: white;
+  border-left: 3px solid var(--gold);
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 20px 8px 0;
+  border-top: 1px solid #344258;
+  font-size: 12px;
+  color: #d4dbe5;
+}
+
+.sidebar-footer span {
+  display: block;
+  color: #8995a8;
+  margin-top: 7px;
+}
+
+/* ==========================================
+   CONTEÚDO PRINCIPAL
+   ========================================== */
+
+
+.topbar {
+  height: 75px;
+  background: white;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 38px;
+  font-size: 18px;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: #e9edf3;
+  border-radius: 50%;
+  font-weight: bold;
+  color: var(--navy-light);
+}
+
+.user-profile strong,
+.user-profile span {
+  display: block;
+  font-size: 16px;
+}
+
+.user-profile span {
+  color: #8490a0;
+  margin-top: 4px;
+}
+
+
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.eyebrow {
+  color: #a18448;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+h1 {
+  font-size: 30px;
+  color: var(--navy);
+  margin: 8px 0;
+}
+
+.subtitle,
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+/* ==========================================
+   CONEXÃO
+   ========================================== */
+
+.connection {
+  background: #fff4df;
+  color: #926b25;
+  border-radius: 20px;
+  padding: 9px 13px;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.connection-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+.connection.connected {
+  background: #e6f5ec;
+  color: #21844b;
+}
+
+.connection.disconnected {
+  background: #fdeaea;
+  color: #b73535;
+}
+
+/* ==========================================
+   PAINEL DE BOAS-VINDAS
+   ========================================== */
+
+.welcome-card {
+  min-height: 175px;
+  background: linear-gradient(120deg, #17243a, #263b59);
+  color: white;
+  border-radius: 12px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+
+.welcome-card p {
+  color: #d5bd83;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.welcome-card h2 {
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+.welcome-card span {
+  color: #d1d8e2;
+  font-size: 14px;
+}
+
+.welcome-symbol {
+  color: var(--gold);
+  border: 1px solid #9d844c;
+  padding: 20px;
+  font-size: 29px;
+  font-weight: bold;
+  opacity: 0.8;
+}
+
+/* ==========================================
+   INDICADORES
+   ========================================== */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+  margin: 25px 0;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 21px;
+  box-shadow: 0 3px 12px rgba(25, 42, 66, 0.03);
+  transition: 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(25, 42, 66, 0.07);
+}
+
+.stat-card span,
+.stat-card small {
+  display: block;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 30px;
+  color: var(--navy);
+  margin: 14px 0 9px;
+}
+
+/* ==========================================
+   ÁREA DOS CHAMADOS
+   ========================================== */
+
+.tickets-section {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 16px rgba(25, 42, 66, 0.035);
+  min-width: 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  font-size: 20px;
+  margin: 0 0 7px;
+}
+
+.section-heading button {
+  background: #f1f3f6;
+  border: 0;
+  padding: 9px 15px;
+  border-radius: 6px;
+  color: #64748b;
+}
+
+/* ==========================================
+   ABAS
+   ========================================== */
+
+.ticket-tabs {
+  display: flex;
+  gap: 22px;
+  border-bottom: 1px solid var(--border);
+  margin: 20px 0;
+}
+
+.ticket-tabs .tab {
+  background: transparent;
+  border: none;
+  padding: 12px 5px;
+  cursor: pointer;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 3px solid transparent;
+  transition: 0.2s ease;
+}
+
+.ticket-tabs .tab:hover {
+  color: var(--navy);
+}
+
+.ticket-tabs .tab.active {
+  color: var(--navy);
+  border-bottom-color: var(--gold);
+}
+
+/* ==========================================
+   TABELA DE CHAMADOS
+   ========================================== */
+
+.table-wrapper {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: white;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tickets-table {
+  width: 100%;
+  min-width: 1300px;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  text-align: left;
+  font-size: 13px;
+}
+
+.tickets-table th {
+  background: #f6f8fb;
+  color: #68768a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 15px 12px;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border);
+}
+
+.tickets-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #edf0f3;
+  color: #46546a;
+  background: white;
+  vertical-align: middle;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tickets-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.tickets-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tickets-table tbody tr:hover td {
+  background: #f8fafd;
+}
+
+.tickets-table td strong,
+.tickets-table td small {
+  display: block;
+}
+
+.tickets-table td strong {
+  color: #263449;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tickets-table td small {
+  color: #8792a1;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+/* Largura das colunas */
+
+.tickets-table th:nth-child(1),
+.tickets-table td:nth-child(1) {
+  width: 75px;
+}
+
+.tickets-table th:nth-child(2),
+.tickets-table td:nth-child(2) {
+  width: 165px;
+}
+
+.tickets-table th:nth-child(3),
+.tickets-table td:nth-child(3) {
+  width: 105px;
+}
+
+.tickets-table th:nth-child(4),
+.tickets-table td:nth-child(4) {
+  width: 105px;
+}
+
+.tickets-table th:nth-child(5),
+.tickets-table td:nth-child(5) {
+  width: 230px;
+}
+
+.tickets-table th:nth-child(6),
+.tickets-table td:nth-child(6) {
+  width: 130px;
+}
+
+.tickets-table th:nth-child(7),
+.tickets-table td:nth-child(7) {
+  width: 125px;
+}
+
+.tickets-table th:nth-child(8),
+.tickets-table td:nth-child(8) {
+  width: 130px;
+}
+
+.tickets-table th:nth-child(9),
+.tickets-table td:nth-child(9) {
+  width: 210px;
+}
+
+/* Número do chamado */
+
+.tickets-table td.ticket-id {
+  white-space: nowrap;
+}
+
+.tickets-table td.ticket-id strong {
+  color: var(--blue);
+  font-size: 16px;
+}
+
+/* Colaborador */
+
+.tickets-table td.ticket-employee {
+  white-space: normal;
+}
+
+.ticket-employee strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ticket-employee small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Descrição */
+
+.tickets-table td.ticket-description {
+  white-space: normal;
+}
+
+.ticket-description span {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  line-height: 1.5;
+  max-height: 36px;
+  overflow-wrap: anywhere;
+}
+
+/* Data */
+
+.tickets-table td.ticket-date {
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+/* Técnico */
+
+.tickets-table td.ticket-technician {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ==========================================
+   ESPAÇO RESERVADO PARA AÇÕES
+   ========================================== */
+
+.tickets-table th:last-child,
+.tickets-table td:last-child {
+  width: 210px;
+  min-width: 210px;
+  text-align: center;
+}
+
+.ticket-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 190px;
+  flex-wrap: wrap;
+}
+
+.ticket-actions button {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 7px 9px;
+  font-size: 10px;
+  font-weight: 700;
+  background: white;
+  color: #526176;
+  transition: 0.2s ease;
+}
+
+.ticket-actions button:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: white;
+}
+
+.ticket-actions small {
+  display: block;
+  max-width: 190px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   STATUS DOS CHAMADOS
+   ========================================== */
+
+.status {
+  display: inline-block;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.status-pendente {
+  background: #fff2d9;
+  color: var(--orange);
+}
+
+.status-em-andamento {
+  background: #e5efff;
+  color: #3268ac;
+}
+
+.status-concluido {
+  background: #e4f4e9;
+  color: var(--green);
+}
+
+.status-cancelado {
+  background: #fce8e8;
+  color: var(--red);
+}
+
+/* ==========================================
+   ESTADOS VAZIOS E MENSAGENS
+   ========================================== */
+
+.empty-state {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #758194;
+}
+
+.empty-icon {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.empty-state strong {
+  color: #344155;
+  font-size: 14px;
+}
+
+.empty-state p {
+  font-size: 12px;
+  max-width: 350px;
+  line-height: 1.6;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 25px;
+  color: #8792a1;
+}
+
+.api-message {
+  color: #21844b;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.footer {
+  text-align: center;
+  color: #929baa;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+/* ==========================================
+   PAGINAÇÃO
+   MANTIDA SEM ALTERAÇÕES
+   ========================================== */
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 16px 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.pagination div {
+  display: flex;
+  gap: 8px;
+}
+
+.pagination button {
+  border: 1px solid #dbe1e8;
+  background: black;
+  border-radius: 6px;
+  padding: 9px 14px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+   ========================================== */
+
+@media (max-width: 1200px) {
+  .content {
+    padding: 28px 24px;
+  }
+
+  .tickets-section {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 190px;
+    min-width: 190px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .content {
+    padding: 25px 20px;
+  }
+
+  .topbar {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+
+  .topbar {
+    padding: 0 18px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tickets-section {
+    padding: 15px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ticket-tabs {
+    gap: 15px;
+  }
+
+  .pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+/* ==========================================
+   BOTÕES DE AÇÃO DOS CHAMADOS
+   ========================================== */
+
+.ticket-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 190px;
+  flex-wrap: wrap;
+}
+
+.ticket-actions .action-button {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 9px 11px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+/* INICIAR ATENDIMENTO - AZUL */
+
+.ticket-actions .action-start {
+  background: #e8f0fb;
+  color: #24558f;
+  border-color: #cbdcf2;
+}
+
+.ticket-actions .action-start:hover:not(:disabled) {
+  background: #24558f;
+  color: #ffffff;
+  border-color: #24558f;
+}
+
+/* CONCLUIR CHAMADO - VERDE */
+
+.ticket-actions .action-complete {
+  background: #e5f4e9;
+  color: #287849;
+  border-color: #c6e5d0;
+}
+
+.ticket-actions .action-complete:hover:not(:disabled) {
+  background: #287849;
+  color: #ffffff;
+  border-color: #287849;
+}
+
+/* CANCELAR CHAMADO - VERMELHO */
+
+.ticket-actions .action-cancel {
+  background: #fceaea;
+  color: #a43c3c;
+  border-color: #f0cccc;
+}
+
+.ticket-actions .action-cancel:hover:not(:disabled) {
+  background: #a43c3c;
+  color: #ffffff;
+  border-color: #a43c3c;
+}
+
+/* BOTÕES DESABILITADOS */
+
+.ticket-actions .action-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* MENSAGEM DE AÇÃO */
+
+.action-message {
+  margin: 12px 0;
+  padding: 12px 15px;
+  border-radius: 6px;
+  background: #eef4fb;
+  color: #173f70;
+  border: 1px solid #d8e5f3;
+  font-size: 13px;
+}
+
+.action-button:hover:not(:disabled) {
+  background: #24558f;
+}
+
+.action-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ticket-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.action-message {
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 6px;
+  background: #eef4fb;
+  color: #173f70;
+  font-size: 13px;
+}
