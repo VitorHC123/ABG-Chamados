@@ -4,19 +4,19 @@ import { Usuario } from "../types/usuario.js";
 export const usuariosPermitidos: Usuario[] = [
   {
     nome: "Administrador TI",
-    email: "vcorreia@cabg.com.br",
+    email: "EMAIL",
     perfil: "ADMIN",
     ativo: true
   },
   {
     nome: "Operador TI",
-    email: "lamorim@cabg.com.br",
+    email: "EMAIL",
     perfil: "OPERADOR",
     ativo: true
   },
   {
     nome: "Gestor 1",
-    email: "pbernardo@cabg.com.br",
+    email: "EMAIL",
     perfil: "CONSULTA",
     ativo: true
   },
