@@ -1,5 +1,3 @@
-&#x20;\<div align="center">
-
 # 🖥️ ABG-CHAMADOS
 
 ### Sistema de Gestão de Chamados de Tecnologia da Informação
@@ -8,13 +6,9 @@
 
 *Tecnologia, organização e eficiência no atendimento.*
 
-\<br>
-
-
-\
-
-
-\</div>
+![Status](https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-orange?style=for-the-badge)
+![Projeto](https://img.shields.io/badge/PROJETO-INSTITUCIONAL-blue?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/VERSIONAMENTO-GIT-black?style=for-the-badge)
 
 ---
 
@@ -24,7 +18,7 @@ O **ABG-CHAMADOS** é uma plataforma interna de gerenciamento de solicitações 
 
 O projeto tem como propósito centralizar e aprimorar o fluxo de atendimento da equipe de TI, proporcionando maior organização, controle operacional, rastreabilidade e eficiência na resolução de demandas tecnológicas.
 
-A solução está sendo concebida para substituir controles descentralizados e processos manuais por um ambiente digital integrado, no qual seja possível registrar, acompanhar, administrar e monitorar os chamados em um único lugar.
+A solução busca substituir controles descentralizados e processos manuais por um ambiente digital integrado, permitindo registrar, acompanhar, administrar e monitorar os chamados em um único lugar.
 
 Mais do que um sistema de abertura de chamados, a proposta é construir uma ferramenta de apoio à gestão de TI, com visibilidade sobre as solicitações, produtividade dos atendimentos e histórico das atividades realizadas.
 
@@ -39,68 +33,62 @@ Mais do que um sistema de abertura de chamados, a proposta é construir uma ferr
 - Disponibilizar indicadores para acompanhamento operacional.
 - Reduzir processos manuais e aumentar a eficiência da equipe.
 
-## ⚙️ Funcionalidades planejadas
+## ⚙️ Funcionalidades
 
-| Módulo                  | Descrição                                                    |
-| :---------------------- | :----------------------------------------------------------- |
-| 🎫 Gestão de chamados   | Registro, consulta e gerenciamento das solicitações.         |
-| 👥 Usuários             | Identificação dos colaboradores e seus respectivos setores.  |
-| 🛠️ Atendimento técnico | Organização das demandas e acompanhamento dos responsáveis.  |
-| 📊 Dashboard            | Indicadores e visão geral dos chamados.                      |
-| 📋 Histórico            | Registro dos atendimentos e respectivas atualizações.        |
-| 🔔 Notificações         | Comunicação sobre movimentações e atualizações dos chamados. |
-| 📁 Categorias           | Classificação e organização das solicitações por tipo.       |
+| Módulo | Descrição |
+|:---|:---|
+| 🎫 Gestão de chamados | Registro, consulta e gerenciamento das solicitações. |
+| 👥 Usuários | Identificação dos colaboradores e seus respectivos setores. |
+| 🛠️ Atendimento técnico | Organização das demandas e acompanhamento dos responsáveis. |
+| 📊 Dashboard | Indicadores e visão geral dos chamados. |
+| 📋 Histórico | Registro dos atendimentos e respectivas atualizações. |
+| 🔔 Notificações | Comunicação sobre movimentações e atualizações dos chamados. |
+| 📁 Categorias | Classificação e organização das solicitações por tipo. |
 
-*As funcionalidades estão sujeitas à implementação e evolução durante o desenvolvimento.*
+## 🏗️ Arquitetura da solução
 
-## 🏗️ Estrutura da solução
-
-A arquitetura proposta considera uma aplicação web integrada a ferramentas já utilizadas no ambiente corporativo.
+A arquitetura considera uma aplicação web integrada a ferramentas utilizadas no ambiente corporativo.
 
 ```text
-                 ABRAMIDES GONÇALVES
-                         │
-                         ▼
-                REGISTRO DE SOLICITAÇÃO
-                         │
-                         ▼
-                  ABG-CHAMADOS
-                   Aplicação Web
-                         │
-              ┌──────────┴──────────┐
-              ▼                     ▼
-        GESTÃO DE TI           ARMAZENAMENTO
-              │                     │
-              ▼                     ▼
-       ATENDIMENTO             EXCEL / SHAREPOINT
-              │
-              ▼
+              ABRAMIDES GONÇALVES
+                       |
+                       ▼
+             REGISTRO DE SOLICITAÇÃO
+                       |
+                       ▼
+                 ABG-CHAMADOS
+                  APLICAÇÃO WEB
+                       |
+             ┌─────────┴─────────┐
+             ▼                   ▼
+        GESTÃO DE TI         ARMAZENAMENTO
+             |                   |
+             ▼                   ▼
+        ATENDIMENTO         EXCEL / SHAREPOINT
+             |
+             ▼
        ACOMPANHAMENTO
-              │
-              ▼
+             |
+             ▼
           DASHBOARD
 ```
 
 ## 💻 Tecnologias e ferramentas
 
-As tecnologias e ferramentas consideradas para o desenvolvimento incluem:
-
-| Tecnologia           | Aplicação                                         |
-| :------------------- | :------------------------------------------------ |
-| Node.js              | Ambiente de execução JavaScript.                  |
-| JavaScript           | Desenvolvimento das funcionalidades da aplicação. |
-| HTML5                | Estrutura das interfaces.                         |
-| CSS3                 | Estilização e identidade visual.                  |
-| Git                  | Controle de versão.                               |
-| GitHub               | Repositório e gerenciamento do código-fonte.      |
-| Microsoft Excel      | Base de dados proposta.                           |
-| Microsoft SharePoint | Armazenamento e integração corporativa proposta.  |
-
-*Stack e integrações em evolução conforme a implementação do projeto.*
+| Tecnologia | Aplicação |
+|:---|:---|
+| Node.js | Ambiente de execução JavaScript. |
+| JavaScript | Desenvolvimento das funcionalidades. |
+| HTML5 | Estrutura das interfaces. |
+| CSS3 | Estilização e identidade visual. |
+| Git | Controle de versão. |
+| GitHub | Hospedagem e gerenciamento do código-fonte. |
+| Microsoft Excel | Base de dados. |
+| Microsoft SharePoint | Armazenamento e integração corporativa. |
 
 ## 📈 Evolução do projeto
 
-O desenvolvimento será realizado de maneira incremental, priorizando a estabilidade, organização e evolução contínua da plataforma.
+O desenvolvimento é realizado de maneira incremental, priorizando estabilidade, organização e evolução contínua.
 
 - [x] Criação do repositório GitHub.
 - [x] Estruturação inicial do projeto.
@@ -114,7 +102,7 @@ O desenvolvimento será realizado de maneira incremental, priorizando a estabili
 
 ## 🔐 Segurança e organização
 
-A solução considera boas práticas de desenvolvimento e proteção das informações corporativas, incluindo:
+A solução considera boas práticas de desenvolvimento e proteção das informações corporativas:
 
 - Controle de acesso aos recursos administrativos.
 - Proteção de informações e credenciais.
@@ -122,22 +110,16 @@ A solução considera boas práticas de desenvolvimento e proteção das informa
 - Separação entre funcionalidades de usuários e administração.
 - Versionamento e controle das alterações no código-fonte.
 
-## 🏢 Identidade institucional
+## 🏢 Sobre o desenvolvimento
 
-**ABRAMIDES GONÇALVES**
-
-Sistema desenvolvido como iniciativa interna de Tecnologia da Informação, direcionado à modernização dos processos de suporte técnico e à melhoria contínua dos serviços prestados aos colaboradores.
+O ABG-CHAMADOS é uma iniciativa interna da equipe de **Tecnologia da Informação da Abramides Gonçalves**, direcionada à modernização dos processos de suporte técnico e à melhoria contínua dos serviços prestados aos colaboradores.
 
 ---
 
-\<div align="center">
-
-### 🚀 ABG-CHAMADOS
+## 🚀 ABG-CHAMADOS
 
 **Desenvolvendo soluções. Simplificando processos.**
 
 *Tecnologia da Informação | Abramides Gonçalves*
 
-\<sub>Projeto interno • Uso corporativo • 2026\</sub>
-
-\</div>
+<sub>Projeto interno • Uso corporativo • 2026</sub>
